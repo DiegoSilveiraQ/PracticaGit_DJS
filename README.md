@@ -1,0 +1,1 @@
+Se realizo la pactica del repositorio, donde se agregaron dos archivos a la rama principal los cuales coresponden a aplicaciones de estructuras condicionales,asi mismo se creo una rama llamada Respaldo donde se anexaron 2 archivos para su posterior modificado.
